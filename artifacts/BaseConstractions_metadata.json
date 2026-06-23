@@ -1,0 +1,77 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "msg",
+						"type": "string"
+					}
+				],
+				"name": "LogMessage",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "val",
+						"type": "uint256"
+					}
+				],
+				"name": "LogUint",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/BaseConstractions.sol": "BaseConstractions"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/BaseConstractions.sol": {
+			"keccak256": "0x0aaa5f72337c0f460d82f6948eaa6f076d3c2f0aeec31891a86668c742a54c8a",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://9fd388c8b27dcd4845eb221701c407f172fb33e8f7f0ba86b9b3dd5fc5293214",
+				"dweb:/ipfs/QmTCEcaAp4BkYpS5aQWm2WWRa4nwfy7jYiAEiyQMez8eXC"
+			]
+		}
+	},
+	"version": 1
+}

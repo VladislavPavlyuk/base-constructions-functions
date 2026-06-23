@@ -1,0 +1,18 @@
+{
+  "contracts/1_Storage.sol": {
+    "__sources__": {
+      "contracts/1_Storage.sol": {
+        "content": "// SPDX-License-Identifier: GPL-3.0\n\npragma solidity >=0.8.2 <0.9.0;\n\n\n\n/**\n * @title Storage\n * @dev Store & retrieve value in a variable\n * @custom:dev-run-script ./scripts/deploy_with_ethers.ts\n */\ncontract Storage {\n\n    uint256 number;\n\n    /**\n     * @dev Store value in variable\n     * @param num value to store\n     */\n    function store(uint256 num) public {\n        number = num;\n    }\n\n    /**\n     * @dev Return value \n     * @return value of 'number'\n     */\n    function retrieve() public view returns (uint256){\n        return number;\n    }\n}",
+        "file": "contracts/1_Storage.sol"
+      }
+    }
+  },
+  "contracts/BaseConstractions.sol": {
+    "__sources__": {
+      "contracts/BaseConstractions.sol": {
+        "content": "// SPDX-License-Identifier: GPL-3.0\n\npragma solidity >=0.8.2 <0.9.0;\n\ncontract BaseConstractions {\n\n    event LogMessage(string msg);\n    event LogUint(uint val);\n\n    constructor()  {\n        \n        uint8 age = 20;\n\n        //if \n        if(age>=18){\n            emit LogMessage(\"Your age > 18. You are eligible for voting.\");\n        }\n\n        if(age<18){\n        //2\n        }\n        else if (age==18){\n                //2\n        }\n        else{\n            //3\n        }\n        //Тернарний оператор: умова ? якщо_правда : якшо_неправда\n        string memory status = (age >= 18) ? \"Adult\" : \"Minor\";\n        age >= 18 ? \"Adult\" :  \"Minor\";\n        //if-else-if + enum\n        Color color = Color.Red;\n        if (color == Color.Red){\n            //1\n        }\n        else if (color == Color.Green){\n            //2\n        }\n        else if (color == Color.Blue){\n            //3\n        }\n        // ЦИКЛИ\n        //while\n        uint w = 0;\n        while(w < 10){\n            w++;\n        }\n        emit LogUint(w);\n\n        //do-while\n        uint d = 0;\n        do{\n            d++;\n        }while(d < 10);\n        emit LogUint(d);\n\n        //for\n        for(uint i = 0; i < 10; i++){\n            emit LogUint(i);\n        }\n\n        // for\n        for(;;){\n\n        }\n        //  break, continue\n        for(uint i = 0; i < 10; i++){\n            if(i == 5){\n                break;\n            }\n            if(i % 2 == 0){\n                continue;\n            }\n            emit LogUint(i);\n        }\n        //  break, continue , while\n        uint i;\n        while (true) {\n            if (i == 5) {\n                break;\n            }\n            if (i % 2 == 0) {\n                continue;\n            }\n            emit LogUint(i);\n        }\n\n        //unchecked\n        for (uint i = 0; i < 10; i++) {\n            unchecked {\n                i++;\n                i = i + 1;\n                i += 1;\n            }\n        }\n\n        //for + array\n        uint[] memory arr = new uint[](10);\n        for(uint i = 0; i < arr.length; i++){\n            arr[i] = i;\n        }\n\n        //Оптимізований варіант перебирання масиву\n        uint8[10] memory arr2;\n        uint len = arr2.length;\n        for(uint i = 0; i < len;){\n            arr2[i] = uint8(i);\n        }\n\n    }\n    enum Color{\n        Red,\n        Green,\n        Blue\n    }\n}",
+        "file": "contracts/BaseConstractions.sol"
+      }
+    }
+  }
+}
